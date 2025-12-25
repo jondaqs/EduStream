@@ -1,0 +1,8 @@
+{
+  "name": "EduStream PWA",
+  "description": "A high-fidelity interactive learning platform for grades Nursery to 12, featuring AI-powered content creation, teacher verification, and parent-child progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
